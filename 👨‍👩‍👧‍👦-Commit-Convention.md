@@ -331,3 +331,10 @@ Related to: #129, #74
 5. template 설정 해제
   - global로 적용한 경우 `git config --unset --global commit.template`
   - 현재 프로젝트에만 적용한 경우 `git config --unset commit.template`
+
+----
+`Merge Commit Message`
+
+```
+🤝 [Merge] : 원격 저장소와 로컬 저장소 동기화
+```
