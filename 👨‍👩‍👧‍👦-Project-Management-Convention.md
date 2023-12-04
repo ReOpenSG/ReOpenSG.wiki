@@ -20,10 +20,22 @@
 <img width="900" alt="Screenshot 2023-11-14 at 2 20 31 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/76b544f2-c7fc-4af2-b13b-8491c297cc8e">
 
 ### 1-2. 제목 과 내용 적기
-<p style="color:red">기능요청 / 버그보고 유형을 확인하고 적어주세요.</p>
-**제목의 말머리는 `[Issue 유형] - 작업한 단위`으로 통일합니다.** (ex: [Feat] - 캐러셀 컴포넌트 생성 / [Bug] - Solution 페이지 데이터 렌더링 오류)
+<p style="color:red"> 기능요청 / 버그보고 유형을 확인하고 적어주세요.</p>
+
+**제목의 말머리는 [Issue 유형] - 작업한 단위으로 통일합니다.** (ex: [Feat] - 캐러셀 컴포넌트 생성 / [Bug] - Solution 페이지 데이터 렌더링 오류)
 
 <img width="900" alt="Screenshot 2023-11-23 at 5 07 00 PM" src="https://github.com/ReOpenSG/OpenSG_Renewal/assets/101504272/4af81e76-03f3-4782-86c9-3c513b1a6425">
+
+### 1-3. 하위이슈 생성
+
+작업할 issue의 단위가 크다면, 아래 사진과 같이 convert issue를 눌러 하위이슈를 생성합니다.
+
+![Screenshot 2023-12-04 at 9 26 21 AM](https://github.com/ReOpenSG/ReOpenSG/assets/101504272/6cb6f9a4-abc1-4227-9d60-e9ffd33ed06c)
+
+생성된 하위 issue는 issue 템플릿이 적용되지 않으므로, 아래와 같은 부분을 수정해야합니다.
+
+<img width="1276" alt="Screenshot 2023-12-04 at 10 07 24 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/5edd3560-d9f0-422c-bc0e-aa4101e82802">
+
 
 ### 2. 마일스톤
 
@@ -42,27 +54,27 @@
 - 이슈의 주인이 되는 (본 프로젝트에서는 본인) 사람을 체크해줍니다. 
 - 기본적으로 스크럼 마스터가 되어 있으나 체크 해제해주세요. (본인 파트의 이슈일 경우)
 
-<img width="333" alt="스크린샷 2023-07-29 오후 7 20 39" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/e3c85f21-e228-4f9c-b84c-76dc2ea89300">
+<img width="333" alt="Screenshot 2023-12-04 at 9 38 49 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/e5db8337-0cc9-4176-96c3-d5f6081c228d">
 
 ### 2-3. Label
 
 - 라벨을 달아줍니다. 해당하는 모든 항목에 체크해줍니다 . ex) css , html -> html에 tailwind css 수정 중일때
 
-<img width="338" alt="스크린샷 2023-07-29 오후 7 20 53" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/09893874-12b6-4234-8458-2b2465f24067">
+<img width="333" alt="Screenshot 2023-12-04 at 9 39 04 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/90b659dd-2b69-45ae-b0b6-9855add6b315">
 
 ### 2-4. 프로젝트 선택
 
 - 본 이슈에 해당하는 프로젝트를 선택해줍니다.
 
-<img width="331" alt="스크린샷 2023-07-29 오후 7 21 02" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/d1aa588b-3b24-4c9c-837a-6d7ebec4965e">
+<img width="347" alt="Screenshot 2023-12-04 at 9 39 11 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/6057448c-9e40-4e08-a5c3-e36811edd797">
 
 ### 2-5. 마일스톤 프로젝트 상세 일정 선택
 
 - 몇 일 차에 진행할 프로젝트인지 선택해줍니다.
 - 지나간 날짜의 프로젝트 선택지는 표시에 뜹니다.
 
+<img width="338" alt="image" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/eb3c6a1d-8216-4a98-9cd1-b9a9460c85b5">
 
-<img width="331" alt="스크린샷 2023-07-29 오후 7 21 14" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/29cc2972-ca1a-4bf9-8a67-880f92f816d4">
 
 ### 2-6. Submit New Issue (스크린 하단 버튼을 눌러주세요.)
 
@@ -74,24 +86,24 @@
 - 내가 생성한 이슈가 이슈탭에 뜹니다.
 - 눌러 들어가 주세요
 
-<img width="1224" alt="스크린샷 2023-07-29 오후 7 24 39" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/17a21306-e197-4ed3-a08b-4457ee6624de">
+<img width="1244" alt="Screenshot 2023-12-04 at 9 55 21 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/a478fc2c-e806-46b3-89a6-f81b0bd52174">
 
 ### 3-2. 프로젝트 관리하기
 
-<img width="1440" alt="스크린샷 2023-07-29 오후 7 22 36" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/fb8528cc-c1b6-4841-88fb-16b1ac97bdf0">
+<img width="1262" alt="Screenshot 2023-12-04 at 9 55 56 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/a05bb6de-7b3e-4c42-b48e-ef8490d82b84">
 
 - 이슈 스크린의 오른쪽에 project에 섹션에 있는 아래 화살표를 눌러주세요.
 - 3가지 모두 설정 할 필요는 없지만 빨간 색 표시는 모두 해주세요.
 
-<img width="345" alt="스크린샷 2023-07-29 오후 7 23 04" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/f4fa4e28-d4cb-4bd9-be06-d644f0c0f940">
+<img width="337" alt="Screenshot 2023-12-04 at 9 57 30 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/9f64c4cd-463f-4e78-bbb9-26d16252f60c">
 
 #### + Staus 를 누르시면 현재 진행 상황을 넣어주실 수 있습니다. Todo(할 일), In Process(진행 중), Done(이슈 종료)
 
-<img width="507" alt="스크린샷 2023-07-29 오후 7 23 15" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/879e3c0a-e1e4-42b5-9dea-817699a395b1">
+<img width="477" alt="Screenshot 2023-12-04 at 9 57 24 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/3183b97e-a0e5-4b7e-bda5-8c7c1b284a46">
 
-#### 생성된 내 이슈 프로젝트 마일스톤 내에서의 모습 ❤️ 
+#### 생성된 내 이슈 프로젝트 마일스톤 내에서의 모습 
 
-<img width="1419" alt="스크린샷 2023-07-29 오후 8 33 25" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/757d6eb6-2b89-4df0-8756-a90684906358">
+<img width="1435" alt="Screenshot 2023-12-04 at 9 58 38 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/2ca3b834-8694-4d99-a512-b0c0e956a00a">
 
 
 
