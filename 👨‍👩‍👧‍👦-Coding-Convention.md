@@ -238,5 +238,45 @@ flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된
 
 ## 5.1 파일 export 구조
 
+- `export default 컴포넌트명`을 최하단에 작성
+
+
 ```
+import React from 'react';
+
+function Library() {
+  return <div>Library</div>;
+}
+
+export default Library;
+
+```
+
+## 5.2 타입 지정(`prop-types`)
+
+- 자료형을 import하는 방식(import PropTypes가 아님)
+
+```
+import { arrayOf, bool, func, shape, string } from "prop-types";
+
+
+SearchedResultSwiper.propTypes = {
+  contentCategory: shape({
+    title: string.isRequired,
+    data: arrayOf(
+      shape({
+        id: string.isRequired,
+        title: string.isRequired,
+        poster: string.isRequired,
+      })
+    ).isRequired,
+  }).isRequired,
+  searchData: string.isRequired,
+  handleSearchData: func.isRequired,
+  setIsFullView: func.isRequired,
+  setCurrentCategory: func.isRequired,
+  isFullView: bool.isRequired,
+  currentCategory: string,
+};
+
 ```
