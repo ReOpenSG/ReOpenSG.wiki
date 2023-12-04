@@ -149,6 +149,11 @@ getElement();
 
 ![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/5a343488-8e43-459c-abfb-cfcd5a0ff039)
 
+## 3.4 브랜치명
+- 브랜치 명은 views 폴더내 페이지 컴포넌트에 따라 소문자로 작성 ex)`Community 페이지 => 브랜치명 community`
+
+![image](https://github.com/ReOpenSG/ReOpenSG/assets/101504272/fb898a37-d519-4854-9b7d-3f74720eed7c)
+
 
 **api**
 - api 관련된 파일들이 구성됨
