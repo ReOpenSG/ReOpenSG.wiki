@@ -149,12 +149,6 @@ getElement();
 
 ![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/5a343488-8e43-459c-abfb-cfcd5a0ff039)
 
-## 3.4 브랜치명
-- 브랜치 명은 views 폴더내 페이지 컴포넌트에 따라 소문자로 작성 ex)`Community 페이지 => 브랜치명 community`
-
-![image](https://github.com/ReOpenSG/ReOpenSG/assets/101504272/fb898a37-d519-4854-9b7d-3f74720eed7c)
-
-
 **api**
 - api 관련된 파일들이 구성됨
 
@@ -187,7 +181,10 @@ getElement();
 **utils**
 - 재사용이 가능한 유틸리티 함수가 구성될 폴더
 
+## 3.4 브랜치명
+- 브랜치 명은 views 폴더내 페이지 컴포넌트에 따라 소문자로 작성 ex)`Community 페이지 => 브랜치명 community`
 
+![image](https://github.com/ReOpenSG/ReOpenSG/assets/101504272/fb898a37-d519-4854-9b7d-3f74720eed7c)
 
 
 # 4. HTML/CSS
@@ -236,3 +233,10 @@ flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된
 4. float, flex, grid 
     - 주 레이아웃은 flex로 처리한다.
     - float와 grid는 사용을 지양한다.
+
+# ETC
+
+## 5.1 파일 export 구조
+
+```
+```
