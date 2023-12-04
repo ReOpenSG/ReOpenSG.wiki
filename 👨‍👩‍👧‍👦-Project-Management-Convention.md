@@ -97,6 +97,12 @@
 
 <img width="337" alt="Screenshot 2023-12-04 at 9 57 30 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/9f64c4cd-463f-4e78-bbb9-26d16252f60c">
 
+#### Projects 내 Roadmap에서 해당 이슈의 `시작일`을 지정해주세요.
+<img width="1084" alt="Screenshot 2023-12-04 at 10 13 03 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/e2954fdd-a42b-4a64-b834-65e3f57af778">
+
+<img width="1265" alt="Screenshot 2023-12-04 at 10 13 17 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/7e59c8ce-9c4a-4893-ada8-8b2073025e9d">
+
+
 #### + Staus 를 누르시면 현재 진행 상황을 넣어주실 수 있습니다. Todo(할 일), In Process(진행 중), Done(이슈 종료)
 
 <img width="477" alt="Screenshot 2023-12-04 at 9 57 24 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/3183b97e-a0e5-4b7e-bda5-8c7c1b284a46">
@@ -104,6 +110,8 @@
 #### 생성된 내 이슈 프로젝트 마일스톤 내에서의 모습 
 
 <img width="1435" alt="Screenshot 2023-12-04 at 9 58 38 AM" src="https://github.com/ReOpenSG/ReOpenSG/assets/101504272/2ca3b834-8694-4d99-a512-b0c0e956a00a">
+
+
 
 
 
