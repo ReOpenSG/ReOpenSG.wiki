@@ -234,6 +234,15 @@ flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된
     - 주 레이아웃은 flex로 처리한다.
     - float와 grid는 사용을 지양한다.
 
+5. tailwind + module.css 작성법
+```css
+.title {
+   @apply mx-5 my-3 bg-gray-200 flex; // 레이아웃 관련
+   @apply text-lg font-semibold text-red-300; // 텍스트 관련
+   @apply hover:text-purple-400 md:text-sm; // 이벤트, 가상요소, 반응형 등
+}
+```
+
 # ETC
 
 ## 5.1 jsx 파일 구조
@@ -254,29 +263,28 @@ export default Library;
 
 ## 5.2 타입 지정(`prop-types`)
 
-- 자료형을 import하는 방식(import PropTypes가 아님)
+- PropTypes를 import(string, number 등 자료형을 import하는 방식이 아님)
 
 ```
-import { arrayOf, bool, func, shape, string } from "prop-types";
+import { PropTypes } from 'prop-types';
 
 
-SearchedResultSwiper.propTypes = {
-  contentCategory: shape({
-    title: string.isRequired,
-    data: arrayOf(
-      shape({
-        id: string.isRequired,
-        title: string.isRequired,
-        poster: string.isRequired,
-      })
-    ).isRequired,
-  }).isRequired,
-  searchData: string.isRequired,
-  handleSearchData: func.isRequired,
-  setIsFullView: func.isRequired,
-  setCurrentCategory: func.isRequired,
-  isFullView: bool.isRequired,
-  currentCategory: string,
-};
+NoticeList.propTypes = {
+  notices: PropTypes.arrayOf(
+    PropTypes.shape({
+      id: PropTypes.string.isRequired,
+      data: PropTypes.shape({
+        index: PropTypes.number,
+        title: PropTypes.string,
+        content: PropTypes.string,
+        imageUrl: PropTypes.string,
+        updatedAt: PropTypes.shape({
+          seconds: PropTypes.number,
+          nanoseconds: PropTypes.number,
+        }),
+      }).isRequired,
+    }),
+  ).isRequired
+}
 
 ```
